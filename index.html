@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Олександр Стеценко — Консультант з операцій, аналітики та бізнес-трансформації</title>
+    <meta name="description" content="15 років перетворення даних та операцій на вимірні бізнес-результати. Побудова та масштабування аналітичних та операційних моделей для Johnson & Johnson, LVMH, Bank Forward.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Elements -->
+    <div class="glow-bg">
+        <div class="sphere sphere-1"></div>
+        <div class="sphere sphere-2"></div>
+    </div>
+
+    <!-- Header / Nav -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">A.</span>Stetsenko
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">Про мене</a></li>
+                    <li><a href="#value">Цінність</a></li>
+                    <li><a href="#outcomes">Результати</a></li>
+                    <li><a href="#experience">Досвід</a></li>
+                    <li><a href="#cooperation">Співпраця</a></li>
+                    <li><a href="#contact" class="btn btn-secondary">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme" class="theme-btn">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <span class="badge">Консалтинг • Аналітика • Трансформація</span>
+                        <h1>Олександр Стеценко</h1>
+                        <h2 class="dynamic-subtitle">Консультант з операцій, аналітики та бізнес-трансформації</h2>
+                        <p class="hero-lead">
+                            15 років перетворення даних та операційних процесів на реальні вимірні бізнес-результати. Будував та масштабував аналітичні та операційні моделі для <strong>Johnson & Johnson / Kenvue</strong> та <strong>LVMH</strong> в Україні, СНД та країнах Центральної та Східної Європи (CEE).
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary">Почати співпрацю</a>
+                            <a href="#experience" class="btn btn-outline">Мій досвід</a>
+                        </div>
+                        <div class="tech-stack-preview">
+                            <span class="stack-title">Стек:</span>
+                            <div class="stack-tags">
+                                <span class="tag">SQL (Oracle, MS SQL, Snowflake)</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">Power BI</span>
+                                <span class="tag">Tableau</span>
+                                <span class="tag">Qlik</span>
+                                <span class="tag">Azure</span>
+                                <span class="tag">Airflow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="visual-card">
+                            <div class="visual-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="card-title">business_growth_model.py</span>
+                            </div>
+                            <div class="visual-body">
+                                <pre><code><span class="keyword">import</span> analytics_engine <span class="keyword">as</span> ae
+
+<span class="comment"># Ініціалізація оптимізації процесів</span>
+model = ae.BusinessTransformationModel()
+model.load_data(sources=[<span class="string">"Sales"</span>, <span class="string">"Operations"</span>, <span class="string">"S&OP"</span>])
+
+<span class="comment"># Розрахунок ключових метрик</span>
+efficiency = model.optimize_inventory()
+growth = model.redesign_sales_funnel()
+
+print(<span class="string">f"Ефективність складів: +15%"</span>)
+print(<span class="string">f"Зростання продажів: +10%"</span>)
+print(<span class="string">f"Автоматизація рутини: -20%"</span>)
+</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem I Solve Section -->
+        <section id="about" class="problem-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Місія</span>
+                    <h2>Проблема, яку я вирішую</h2>
+                </div>
+                <div class="problem-grid">
+                    <div class="problem-intro-card">
+                        <p>У більшості компаній вже є дані, дашборди, команди та процеси. Але їм часто бракує прозорості: чому падає ефективність, де саме втрачається маржа та які конкретно кроки дадуть найбільший приріст бізнесу.</p>
+                        <p class="highlight-text">Я допомагаю керівникам діагностувати операційні, комерційні та аналітичні проблеми, знаходити першопричини та проектувати практичні рішення.</p>
+                    </div>
+                    <div class="problem-approach-card">
+                        <p>Поєднуючи алгоритмічне мислення, бізнес-аналітику та глибокі операційні знання, я перетворюю невизначеність на чіткі, послідовні кроки для реалізації. Я не зупиняюся на рекомендаціях — я працюю пліч-о-пліч з командою до отримання результатів у цифрах.</p>
+                        <div class="quote-signature">
+                            <span class="quote-line"></span>
+                            <span class="quote-author">Скорочую шлях між проблемою та вимірним результатом.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Where I Create Value Section -->
+        <section id="value" class="value-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Сфери експертизи</span>
+                    <h2>Де я створюю цінність для бізнесу</h2>
+                </div>
+                <div class="value-grid">
+                    <div class="value-card-item">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                        </div>
+                        <h3>Комерційна ефективність & Продажі</h3>
+                        <p>Рішення для уповільненого росту продажів, низької точності прогнозування, слабкої реалізації комерційної стратегії та браку прозорості результатів.</p>
+                    </div>
+                    <div class="value-card-item">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <h3>Ефективність процесів & Операцій</h3>
+                        <p>Оптимізація невизначених зон відповідальності між відділами, усунення ручної звітності, зниження операційних витрат та усунення вузьких місць масштабування.</p>
+                    </div>
+                    <div class="value-card-item">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h3>Дані & Аналітика</h3>
+                        <p>Об'єднання розрізнених джерел, виправлення неузгоджених метрик та низької якості даних, прискорення прийняття рішень на основі аналітики, якою користуються.</p>
+                    </div>
+                    <div class="value-card-item">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <h3>Управління & KPI</h3>
+                        <p>Впровадження KPI-фреймворків, посилення виконавчої дисципліни, створення прозорих звітів та дашбордів для топ-менеджменту та акціонерів.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Engagement Outcomes -->
+        <section id="outcomes" class="outcomes-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Досягнення</span>
+                    <h2>Результати в цифрах</h2>
+                    <p class="section-lead">Реальні показники ефективності проектів, які я очолював та реалізував</p>
+                </div>
+                <div class="outcomes-grid">
+                    <div class="outcome-card">
+                        <div class="outcome-number"><span class="counter" data-target="10">0</span>%</div>
+                        <p class="outcome-label">Продажів</p>
+                        <p class="outcome-desc">Завдяки редизайну архітектури комерційного аналізу та звітності.</p>
+                    </div>
+                    <div class="outcome-card">
+                        <div class="outcome-number"><span class="counter" data-target="15">0</span>%</div>
+                        <p class="outcome-label">Ефективність запасів</p>
+                        <p class="outcome-desc">Та зменшення рівня неліквідних запасів на 50% завдяки S&OP.</p>
+                    </div>
+                    <div class="outcome-card">
+                        <div class="outcome-number"><span class="counter" data-target="-18">0</span>%</div>
+                        <p class="outcome-label">Витрат на вендорів</p>
+                        <p class="outcome-desc">Шляхом оптимізації процесів закупівель та аналізу використання ресурсів.</p>
+                    </div>
+                    <div class="outcome-card">
+                        <div class="outcome-number"><span class="counter" data-target="-20">0</span>%</div>
+                        <p class="outcome-label">Ручної рутини</p>
+                        <p class="outcome-desc">Через автоматизацію процесів підготовки даних для швидких рішень.</p>
+                    </div>
+                </div>
+                <div class="outcomes-bullets">
+                    <div class="bullet-card">
+                        <h3>Стандартизація KPI</h3>
+                        <p>Розробив та впровадив єдині стандарти звітності та KPI на рівні кількох країн без розширення штату.</p>
+                    </div>
+                    <div class="bullet-card">
+                        <h3>Банківська аналітика</h3>
+                        <p>З нуля створив та структурував відділ аналітики банку: найм команди, регламенти, впровадження систем аналізу.</p>
+                    </div>
+                    <div class="bullet-card">
+                        <h3>Масштабовані екосистеми</h3>
+                        <p>Побудував надійні екосистеми даних (ETL → Сховище → BI) для оперативного прийняття рішень керівництвом на ринках CEE та CIS.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="experience-layout">
+                    <div class="experience-info">
+                        <div class="sticky-side">
+                            <span class="section-subtitle">Шлях</span>
+                            <h2>Професійний досвід</h2>
+                            <p>Понад 15 років успішної роботи у FMCG, фармацевтиці, банкінгу, виробництві та преміум-сегменті.</p>
+                            
+                            <!-- Endurance Sport Card -->
+                            <div class="sport-card">
+                                <div class="sport-icon">🏃‍♂️🏊‍♂️</div>
+                                <h4>Дисципліна у житті та бізнесі</h4>
+                                <p>Я є спортсменом на витривалість (учасник запливів <strong>Oceanman</strong> на відкритій воді, ультрамарафонець). Цей самий підхід я приношу у складні трансформації: стартувати, тримати темп та фінішувати з результатами.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-container">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-time">2019 – Теперішній час</div>
+                            <div class="timeline-content">
+                                <h3>Johnson & Johnson / Kenvue</h3>
+                                <span class="role-badge">Head of Product & Data Analytics (Ukraine → CIS → CEE)</span>
+                                <p>Побудова та масштабування операційної моделі на основі даних у сферах продажів, фінансів та операційної діяльності.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-time">2013 – 2018</div>
+                            <div class="timeline-content">
+                                <h3>LVMH (Moët Hennessy • Louis Vuitton)</h3>
+                                <span class="role-badge">Sales & Forecasting Analyst</span>
+                                <p>Впровадження інтегрованого планування (S&OP), комерційної аналітики та CRM-екосистеми для регіональних команд.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-time">2011 – 2019</div>
+                            <div class="timeline-content">
+                                <h3>Bank Forward</h3>
+                                <span class="role-badge">Head of Planning & Reporting • Head of Analytics Dept</span>
+                                <p>Управління фінансовою та регуляторною аналітикою. Створення та розвиток аналітичного департаменту банку з нуля.</p>
+                            </div>
+                        </div>
+
+                        <!-- Projects Block inside Experience -->
+                        <div class="projects-block">
+                            <h3>Окремі проекти та консалтинг</h3>
+                            <div class="projects-grid">
+                                <div class="project-mini-card">
+                                    <h4>Penyora Coffee</h4>
+                                    <span class="mini-badge">Head of Analytics</span>
+                                    <p>Розвиток екосистеми BI, аналіз продажів та управління P&L.</p>
+                                </div>
+                                <div class="project-mini-card">
+                                    <h4>SpivDiia</h4>
+                                    <span class="mini-badge">BI Leader</span>
+                                    <p>Побудова бізнес-аналітики та звітності для великого благодійного фонду.</p>
+                                </div>
+                                <div class="project-mini-card">
+                                    <h4>Concept 21 / Buttermilk</h4>
+                                    <span class="mini-badge">Finance Analyst</span>
+                                    <p>Проведення детального фінансового аналізу та моделювання.</p>
+                                </div>
+                                <div class="project-mini-card">
+                                    <h4>Cork Startup</h4>
+                                    <span class="mini-badge">Founder</span>
+                                    <p>Стратегічне планування, логістика, P&L моделювання та вихід на ринок.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ways to Work Together Section -->
+        <section id="cooperation" class="cooperation-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Формати</span>
+                    <h2>Як ми можемо співпрацювати</h2>
+                </div>
+                <div class="cooperation-grid">
+                    <div class="coop-card">
+                        <div class="coop-num">01</div>
+                        <h3>Діагностичний спринт</h3>
+                        <p>Швидка оцінка поточної ситуації в операціях чи аналітиці, пошук кореня проблем та створення дорожньої карти дій.</p>
+                    </div>
+                    <div class="coop-card">
+                        <div class="coop-num">02</div>
+                        <h3>Проектна трансформація</h3>
+                        <p>Вирішення конкретної проблеми компанії від етапу аналізу до впровадження результату "під ключ".</p>
+                    </div>
+                    <div class="coop-card">
+                        <div class="coop-num">03</div>
+                        <h3>Fractional Leadership</h3>
+                        <p>Тимчасове управління вашим відділом даних (Head of Data) або операцій на період побудови процесів чи перехідного етапу.</p>
+                    </div>
+                    <div class="coop-card">
+                        <div class="coop-num">04</div>
+                        <h3>Executive Advisory</h3>
+                        <p>Регулярний стратегічний супровід та менторинг лідерів компанії під час масштабування бізнесу.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-subtitle">Контакти</span>
+                        <h2>Давайте обговоримо ваші виклики</h2>
+                        <p>Якщо вашому бізнесу потрібна чітка аналітика, прозорі процеси та зростання ефективності — залиште заявку або зв'яжіться зі мною напряму.</p>
+                        
+                        <div class="contact-methods">
+                            <a href="mailto:Stetsenko.a.u@gmail.com" class="contact-method-item">
+                                <div class="method-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Електронна пошта</span>
+                                    <strong>Stetsenko.a.u@gmail.com</strong>
+                                </div>
+                            </a>
+
+                            <a href="tel:+380932078180" class="contact-method-item">
+                                <div class="method-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Телефон / Telegram</span>
+                                    <strong>+38 (093) 207-81-80</strong>
+                                </div>
+                            </a>
+
+                            <div class="contact-method-item">
+                                <div class="method-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Локація</span>
+                                    <strong>Україна (Відкритий до релокації)</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form id="portfolio-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Ваше ім'я</label>
+                                <input type="text" id="name" name="name" required placeholder="Іван Іванов">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="name@company.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Повідомлення</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Опишіть завдання або проект..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">Надіслати повідомлення</button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Олександр Стеценко. Всі права захищені.</p>
+            <div class="footer-links">
+                <a href="#about">Про мене</a>
+                <a href="#value">Цінність</a>
+                <a href="#experience">Досвід</a>
+                <a href="#cooperation">Співпраця</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
